@@ -1,0 +1,16 @@
+[
+  {
+    "id": "assignment-1",
+    "title": "Data Structures Exercise",
+    "description": "Practise arrays, stacks and queues.",
+    "course": "CSI 211",
+    "status": "Pending"
+  },
+  {
+    "id": "assignment-2",
+    "title": "Database Systems Practice",
+    "description": "Write queries using sample tables.",
+    "course": "CSI 213",
+    "status": "Open"
+  }
+]

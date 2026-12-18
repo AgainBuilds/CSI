@@ -1,0 +1,55 @@
+[
+  {
+    "id": "csi211",
+    "code": "CSI 211",
+    "name": "Data Structures",
+    "description": "Organizing, storing and processing data.",
+    "outline": [
+      "Introduction to data structures",
+      "Algorithm analysis",
+      "Linear and non-linear structures"
+    ],
+    "scheme": [
+      "Weeks 1–2: Introduction",
+      "Weeks 3–5: Arrays, stacks and queues",
+      "Weeks 6–8: Linked lists and trees"
+    ],
+    "topics": [
+      "Introduction to Data Structures",
+      "Arrays and Strings",
+      "Stacks and Queues",
+      "Linked Lists"
+    ],
+    "materials": [
+      "Course outline (PDF)",
+      "Course scheme (PDF)",
+      "Lecture notes"
+    ]
+  },
+  {
+    "id": "csi213",
+    "code": "CSI 213",
+    "name": "Database Systems",
+    "description": "Database design, queries and management.",
+    "outline": [
+      "Database concepts",
+      "Relational models",
+      "SQL and normalization"
+    ],
+    "scheme": [
+      "Weeks 1–2: Fundamentals",
+      "Weeks 3–5: Relational modelling",
+      "Weeks 6–9: SQL"
+    ],
+    "topics": [
+      "Database Fundamentals",
+      "Relational Model",
+      "SQL Basics",
+      "Normalization"
+    ],
+    "materials": [
+      "Course outline (PDF)",
+      "SQL practice sheet"
+    ]
+  }
+]

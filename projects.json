@@ -1,0 +1,17 @@
+[
+  {
+    "id": "project-1",
+    "title": "Student resource page",
+    "description": "Organize useful learning links."
+  },
+  {
+    "id": "project-2",
+    "title": "Task tracker",
+    "description": "Practise adding and completing tasks."
+  },
+  {
+    "id": "project-3",
+    "title": "Open-source starter",
+    "description": "Explore beginner-friendly contributions."
+  }
+]
